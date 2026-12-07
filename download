@@ -1,0 +1,16 @@
+# Credentials
+api_key.txt
+.env
+.env.*
+!.env.example
+# Generated artifacts and local environment
+step1_output/
+step2_output/
+output/
+media/
+*.mp3
+*.mp4
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
